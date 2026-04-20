@@ -20,6 +20,7 @@ def main():
         dt = time.tick(60) / 1000
         screen.fill("black")
         player.draw(screen)
+        player.update(dt)
         pygame.display.flip()
 
     print("Starting Asteroids with pygame version: VERSION")
