@@ -50,7 +50,7 @@ def main():
             for a in shots:
                 if i.collides_with(a):
                     log_event("asteroid_shot")
-                    i.kill()
+                    i.split()
                     a.kill()
 
         
